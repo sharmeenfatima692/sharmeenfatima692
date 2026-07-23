@@ -1,4 +1,46 @@
-## Hi there 👋
+ Hi, I'm Sharmeen Fatima 
+
+ About Me
+
+- 🎓 MBA in Artificial Intelligence & Data Science
+- 🎓 BBA Graduate
+- 📊 Aspiring Data Analyst & Business Analyst
+- 💻 Currently learning Python, SQL, Power BI & Machine Learning
+- 📍 Dehradun, India
+
+
+ Skills
+
+- Python
+- SQL
+- Power BI
+- Machine Learning
+- Data Analytics
+- Business Intelligence
+- ETL (SSIS)
+- Databricks
+- PySpark
+- Excel
+
+
+
+ Currently Learning
+
+- Python Programming
+- Data Analysis
+- Machine Learning
+- Data Engineering
+
+
+
+ Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/sharmeen-fatima-68702b399
+- Email: sharmeenfatima692@gmail.com
+
+
+
+⭐ Thanks for visiting my profile!
 
 <!--
 **sharmeenfatima692/sharmeenfatima692** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
