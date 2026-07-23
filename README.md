@@ -36,7 +36,7 @@
  Connect with Me
 
 - LinkedIn: https://www.linkedin.com/in/sharmeen-fatima-68702b399
-- Email: sharmeenfatima692@gmail.com
+
 
 
 
