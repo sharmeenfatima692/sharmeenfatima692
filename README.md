@@ -1,58 +1,49 @@
- Hi, I'm Sharmeen Fatima 
+# Hi, I'm Sharmeen Fatima 👋
 
- About Me
+### Aspiring Data Analyst | Data Science & AI | Python | SQL | Power BI
 
-- 🎓 MBA in Artificial Intelligence & Data Science
-- 🎓 BBA Graduate
-- 📊 Aspiring Data Analyst & Business Analyst
-- 💻 Currently learning Python, SQL, Power BI & Machine Learning
-- 📍 Dehradun, India
+I am an MBA graduate in Artificial Intelligence & Data Science with a BBA background, interested in Data Analytics, Business Intelligence, and Machine Learning.
 
+I enjoy working with data to identify patterns, generate insights, and solve business problems using analytical and visualization tools.
 
- Skills
+## 🎓 Education
+
+- MBA – Artificial Intelligence & Data Science
+- BBA – Bachelor of Business Administration
+
+## 🛠️ Technical Skills
 
 - Python
 - SQL
+- Pandas & NumPy
+- Matplotlib & Seaborn
 - Power BI
+- Excel
 - Machine Learning
+- ETL / Data Engineering
+- PySpark
+- Databricks
+
+## 📊 Featured Projects
+
+- 🏠 Airbnb Booking Analysis – Exploratory Data Analysis
+- 💳 Credit Risk / Loan Analysis
+- 🌱 Carbon Credit Price Prediction
+- 🔄 ETL & Data Engineering Projects
+
+## 📈 Areas of Interest
+
 - Data Analytics
 - Business Intelligence
-- ETL (SSIS)
-- Databricks
-- PySpark
-- Excel
-
-
-
- Currently Learning
-
-- Python Programming
-- Data Analysis
 - Machine Learning
+- Data Visualization
 - Data Engineering
 
-
-
- Connect with Me
+## 🔗 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/sharmeen-fatima-68702b399
+- GitHub: https://github.com/sharmeenfatima692
 
-
-
+---
 
 ⭐ Thanks for visiting my profile!
-
-<!--
-**sharmeenfatima692/sharmeenfatima692** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
