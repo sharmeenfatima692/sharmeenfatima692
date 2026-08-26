@@ -2,9 +2,7 @@
 
 ### Aspiring Data Analyst | Data Science & AI | Python | SQL | Power BI
 
-I am an MBA graduate in Artificial Intelligence & Data Science with a BBA background, interested in Data Analytics, Business Intelligence, and Machine Learning.
-
-I enjoy working with data to identify patterns, generate insights, and solve business problems using analytical and visualization tools.
+I am currently pursuing an MBA in Artificial Intelligence & Data Science, with a BBA background and a strong interest in Data Analytics, Business Intelligence, and Machine Learning.
 
 ## 🎓 Education
 
