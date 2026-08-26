@@ -26,18 +26,19 @@ I enjoy working with data to identify patterns, generate insights, and solve bus
 
 ## 📊 Featured Projects
 
-- 🏠 Airbnb Booking Analysis – Exploratory Data Analysis
-- 💳 Credit Risk / Loan Analysis
-- 🌱 Carbon Credit Price Prediction
-- 🔄 ETL & Data Engineering Projects
+- 🏠 [Airbnb Booking Analysis – Exploratory Data Analysis](https://github.com/sharmeenfatima692/Airbnb-Booking-Analysis-EDA)
+- 📈 [Power BI Sales & Returns Dashboard](https://github.com/sharmeenfatima692/powerbi-sales-returns-dashboard)
+- 🤖 [Customer Churn Prediction](https://github.com/sharmeenfatima692/customer-churn-prediction)
 
-## 📈 Areas of Interest
+## 📌 Areas of Interest
 
-- Data Analytics
-- Business Intelligence
-- Machine Learning
-- Data Visualization
-- Data Engineering
+- 📊 Data Analytics
+- 🐍 Python
+- 🗄️ SQL
+- 📈 Power BI
+- 🤖 Machine Learning
+- 📉 Data Visualization
+  
 
 ## 🔗 Connect With Me
 
