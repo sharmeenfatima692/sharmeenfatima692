@@ -1,75 +1,129 @@
-# Hi, I'm Sharmeen Fatima 👋
+# SHARMEEN FATIMA
+### Data • Intelligence • Innovation
 
-### Data Analyst | AI & Machine Learning | Python | SQL | Power BI
+**Data Analyst | AI/ML Enthusiast | Python Developer | Business Intelligence**
 
-MBA graduate in Artificial Intelligence & Data Science with a BBA background and hands-on experience in data analytics, business intelligence, machine learning, and predictive modelling. I enjoy transforming data into meaningful insights and building practical, data-driven solutions.
+I am an MBA graduate in Artificial Intelligence & Data Science, passionate about building intelligent applications, developing predictive models, and transforming complex data into meaningful business insights.
 
-## 🎓 Education
-- MBA – Artificial Intelligence & Data Science
-- BBA – Bachelor of Business Administration
+My work lies at the intersection of **Artificial Intelligence, Machine Learning, Data Analytics, and Business Intelligence**. I enjoy taking ideas beyond theory and turning them into practical solutions through experimentation, analytical thinking, and technology.
 
-## 🛠️ Technical Skills
-- **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Excel
-- **Visualization:** Power BI, Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, XGBoost
-- **Other Technologies:** Jupyter Notebook, Git, GitHub
-
-## 🚀 Featured Projects
-
-### 1. EnergiX AI – Explainable Energy Consumption Forecasting
-Machine learning project focused on one-hour-ahead building power demand forecasting and energy efficiency analysis using electricity and weather data.
-
-**Tools:** Python | Pandas | Scikit-learn | XGBoost | Matplotlib | Jupyter Notebook
-
-[View Project](https://github.com/sharmeenfatima692/EnergiX-AI)
-
-### 2. DataMind AI – AI Data Analyst Chatbot
-An AI-powered data analyst chatbot designed to help users explore datasets and generate data-driven insights through natural-language interaction.
-
-**Tools:** Python | Streamlit | Gemini API | Pandas
-
-[View Project](https://github.com/sharmeenfatima692/DataMind-AI)
-
-### 3. Olist E-Commerce Sales Analytics
-End-to-end e-commerce analytics project using SQL, Python and Power BI to analyze sales, customers, products, delivery performance and customer segmentation.
-
-**Tools:** SQL | Python | Pandas | Power BI | RFM Analysis
-
-[View Project](https://github.com/sharmeenfatima692/Olist-Ecommerce-Sales-Analytics)
-
-### 4. Customer Churn Prediction
-Machine learning project focused on customer churn analysis and identifying factors influencing customer retention.
-
-**Tools:** Python | Pandas | Scikit-learn | XGBoost
-
-[View Project](https://github.com/sharmeenfatima692/customer-churn-prediction)
-
-### 5. Airbnb Booking Analysis
-Exploratory data analysis of Airbnb listings to identify pricing, availability, location and room-type patterns.
-
-**Tools:** Python | Pandas | Matplotlib | Seaborn | Jupyter Notebook
-
-[View Project](https://github.com/sharmeenfatima692/Airbnb-Booking-Analysis-EDA)
-
-### 6. Power BI Sales & Returns Dashboard
-Interactive dashboard designed to analyze sales performance, returns, customer trends and regional business performance.
-
-**Tools:** Power BI | DAX | Data Visualization
-
-[View Project](https://github.com/sharmeenfatima692/powerbi-sales-returns-dashboard)
-
-## 🎯 Areas of Interest
-- Data Analytics & Business Intelligence
-- Artificial Intelligence & Machine Learning
-- Predictive Analytics
-- Data Visualization
-- Explainable Machine Learning
-
-## 🤝 Connect With Me
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sharmeen-fatima-68702b399)
-- **GitHub:** [Explore my repositories](https://github.com/sharmeenfatima692)
+**My approach:** Understand the problem. Explore the data. Build the solution. Deliver insights.
 
 ---
 
-⭐ Thanks for visiting my profile!
+## THE PORTFOLIO
+
+A collection of nine projects demonstrating my work across intelligent applications, predictive modelling, business analytics, and full-stack development.
+
+### 01 — Artificial Intelligence & Intelligent Applications
+
+Projects focused on applying AI to practical problems through conversational interfaces, information retrieval, and intelligent data processing.
+
+**MedSynapse AI — Intelligent Medical Research Assistant**
+
+A retrieval-augmented generation (RAG) application designed to retrieve relevant information from medical research documents and provide context-aware responses.
+
+*Core technologies:* Python · Gemini API · Sentence Transformers · Vector Database · RAG
+
+**DataMind AI — Conversational Data Analyst**
+
+An AI-powered data analysis chatbot that allows users to explore datasets and obtain analytical insights through natural-language interaction.
+
+*Core technologies:* Python · Streamlit · Gemini API · Pandas
+
+---
+
+### 02 — Predictive Modelling & Machine Learning
+
+Projects exploring forecasting, predictive analytics, model interpretation, and data-driven decision-making.
+
+**EnergiX AI — Explainable Energy Consumption Forecasting**
+
+A machine learning project focused on one-hour-ahead building electricity demand forecasting and energy efficiency analysis using electricity consumption and weather data.
+
+*Core technologies:* Python · Pandas · Scikit-learn · XGBoost · Explainable ML
+
+**DELTASCOPE — Data Centre Intelligence & GPU Capacity Forecasting**
+
+A project direction focused on data-centre intelligence, GPU capacity forecasting, predictive analysis, and understanding the factors influencing computing demand.
+
+*Core technologies:* Python · Machine Learning · XGBoost · LightGBM · SHAP · Streamlit
+
+**Customer Churn Prediction**
+
+A predictive analytics project designed to identify customer attrition patterns and analyse the factors influencing customer retention through machine learning.
+
+*Core technologies:* Python · Pandas · Scikit-learn · XGBoost
+
+---
+
+### 03 — Business Intelligence & Data Analytics
+
+Projects demonstrating how data analysis and visualisation can support business performance evaluation and strategic decision-making.
+
+**Olist E-Commerce Analytics**
+
+An end-to-end e-commerce analytics project examining sales performance, customer behaviour, product trends, delivery performance, and customer segmentation.
+
+*Core technologies:* SQL · Python · Pandas · Power BI · RFM Analysis
+
+**Airbnb Booking Analysis**
+
+An exploratory data analysis project investigating accommodation listings, pricing patterns, availability, geographical distribution, and room-type preferences.
+
+*Core technologies:* Python · Pandas · Matplotlib · Seaborn
+
+**Power BI Sales & Returns Dashboard**
+
+An interactive business intelligence dashboard designed to monitor sales performance, returns, customer trends, and regional business outcomes.
+
+*Core technologies:* Power BI · DAX · Data Modelling · Visualization
+
+---
+
+### 04 — Full-Stack Application Development
+
+**DineFlow — Restaurant Operations Management Platform**
+
+A full-stack restaurant management solution designed to digitise restaurant workflows through digital ordering, kitchen coordination, billing, customer management, and operational monitoring.
+
+*Core technologies:* Python · Streamlit · Supabase · PostgreSQL · GitHub
+
+---
+
+## TECHNOLOGY TOOLKIT
+
+| Domain | Tools & Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy, Excel |
+| Machine Learning | Scikit-learn, XGBoost, LightGBM |
+| AI & Generative AI | Gemini API, RAG, SHAP |
+| Business Intelligence | Power BI, DAX |
+| Data Visualization | Matplotlib, Seaborn, Plotly |
+| Databases | PostgreSQL, Supabase |
+| Development | Jupyter Notebook, Streamlit, Git, GitHub |
+
+---
+
+## WHAT I'M INTERESTED IN
+
+- Developing practical AI and machine learning applications.
+- Building predictive models and forecasting solutions.
+- Exploring explainable and responsible AI.
+- Converting business data into actionable insights.
+- Creating intelligent, data-driven products.
+
+---
+
+## LET'S CONNECT
+
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/sharmeen-fatima-68702b399)
+
+**GitHub:** [Explore my repositories](https://github.com/sharmeenfatima692)
+
+---
+
+*Building with data. Thinking with intelligence. Creating with purpose.*
+
+⭐ Thanks for exploring my portfolio!
