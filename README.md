@@ -67,6 +67,12 @@ An end-to-end e-commerce analytics project examining sales performance, customer
 
 *Core technologies:* SQL · Python · Pandas · Power BI · RFM Analysis
 
+**[AI Influencer Disclosure Analysis](https://github.com/sharmeenfatima692/ai-influencer-disclosure-analysis) — Consumer Trust & Purchase Intention**
+
+A marketing analytics project using a public 600-person randomised experiment to test whether labelling an influencer as AI-generated affects brand trust and purchase intention.
+
+*Core technologies:* Python · Pandas · NumPy · SciPy · Seaborn · Hypothesis Testing · Mediation Analysis
+
 **Airbnb Booking Analysis**
 
 An exploratory data analysis project investigating accommodation listings, pricing patterns, availability, geographical distribution, and room-type preferences.
