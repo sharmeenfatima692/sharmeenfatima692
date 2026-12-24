@@ -13,7 +13,7 @@ My work lies at the intersection of **Artificial Intelligence, Machine Learning,
 
 ## THE PORTFOLIO
 
-A collection of nine projects demonstrating my work across intelligent applications, predictive modelling, business analytics, and full-stack development.
+A collection of projects demonstrating my work across intelligent applications, predictive modelling, business analytics, and full-stack development.
 
 ### 01 — Artificial Intelligence & Intelligent Applications
 
